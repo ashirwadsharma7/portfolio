@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ashirwad Sharma | BCA Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    transition:0.4s;
+}
+
+/* LIGHT MODE */
+.light{
+    background:white;
+    color:black;
+}
+
+.light nav, .light footer{
+    background:#ddd;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 10%;
+    background:#111827;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    background:linear-gradient(135deg,#1e293b,#0f172a);
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero span{
+    color:#38bdf8;
+}
+
+.btn{
+    margin-top:20px;
+    padding:10px 25px;
+    background:#38bdf8;
+    color:black;
+    border-radius:25px;
+    text-decoration:none;
+    font-weight:bold;
+    border:none;
+    cursor:pointer;
+}
+
+section{
+    padding:60px 10%;
+    opacity:0;
+    transform:translateY(40px);
+    transition:1s;
+}
+
+section.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+h2{
+    margin-bottom:20px;
+    color:#38bdf8;
+}
+
+.skills span{
+    display:inline-block;
+    background:#1e293b;
+    padding:10px 20px;
+    margin:10px;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.skills span:hover{
+    background:#38bdf8;
+    color:black;
+}
+
+#notesBox{
+    background:#1e293b;
+    padding:20px;
+    border-radius:10px;
+    margin-top:20px;
+    display:none;
+}
+
+.project-card{
+    background:#1e293b;
+    padding:20px;
+    margin:15px 0;
+    border-radius:10px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    max-width:400px;
+}
+
+input, textarea{
+    padding:10px;
+    border-radius:5px;
+    border:none;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#111827;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h3>MY PORTFOLIO</h3>
+    <div>
+        <a href="#about">About</a>
+        <a href="#languages">languages</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button onclick="toggleTheme()" class="btn">Theme</button>
+    </div>
+</nav>
+
+<div class="hero">
+    <h1>Hello, I'm <span>ASHIRWAD KUMAR SHARMA</span></h1>
+    <p>BCA Student | Aspiring Software Developer | Learner</p>
+    <a href="#contact" class="btn">Contact Me</a>
+</div>
+
+<section id="about">
+<h2>About Me</h2>
+
+<div style="display:flex;flex-wrap:wrap;gap:30px;align-items:center;">
+    <img src="personal/image/profile.jpg" alt="Profile"
+    style="width:200px;border-radius:50%;border:4px solid #38bdf8;">
+
+    <div>
+        <p><strong>Course:</strong> Bachelor of Computer Applications</p>
+        <p><strong>Semester:</strong> 4th Semester</p>
+        <p><strong>College:</strong> Institute Of Computer Science And Technology Shepa, Varanasi</p>
+        <p><strong>Goal:</strong> To become a skilled Software developer.</p>
+        <br>
+        <a href="resume.pdf" download class="btn">Download Resume</a>
+    </div>
+</div>
+</section>
+
+<section id="languages">
+<h2>Basic Programming languages (Click to View)</h2>
+<div class="skills">
+    <span onclick="showNotes('python')">Python</span>
+    <span onclick="showNotes('java')">java</span>
+    <span onclick="showNotes('JavaScript')">JavaScript</span>
+    <span onclick="showNotes('c')">C Programming</span>
+    <span onclick="showNotes('cpp')">C++</span>
+    <span onclick="showNotes('html')">HTML</span>
+    <span onclick="showNotes('DataStructure')">Data Structure</span>
+    <span onclick="showNotes('css')">css</span>
+</div>
+
+<div id="notesBox"></div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="project-card">
+    <h3>Student Management System</h3>
+    <p>Built using Python and MySQL to manage student records.</p>
+</div>
+
+<div class="project-card">
+    <h3>Portfolio Website</h3>
+    <p>Responsive personal website using HTML, CSS and JavaScript.</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+
+<form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit" class="btn">Send Message</button>
+</form>
+
+<br>
+<p>Email: ashirwadk235k@gmail.com</p>
+<p>Phone: +91-8873323181</p>
+<p>Instagram: <a href="https://www.instagram.com/ashirwadsharma_7" target="_blank">@ashirwadsharma_7</a></p>
+<p>GitHub: <a href="https://github.com/ashirwadsharma7" target="_blank">ashirwadsharma7</a></p>
+<p>LinkedIn: <a href="https://www.linkedin.com/in/ashirwad-sharma-a70513330/" target="_blank">ASHIRWAD SHARMA</a></p>
+<p>Youtube: <a href="https://www.youtube.com/@drawnfandom" target="_blank">Drawn Fandom</a></p>
+</section>
+
+<footer>
+<p>© 2026 Ashirwad Kumar Sharma | BCA Portfolio</p>
+</footer>
+
+<script>
+function toggleTheme(){
+    document.body.classList.toggle("light");
+}
+
+function showNotes(skill){
+    const notes = {
+        python: `<h3>Python</h3>
+        <p>Python is a high-level programming language.</p>
+        <ul>
+        <li>Easy syntax</li>
+        <li>Used in AI and ML</li>
+        <li>Supports OOP</li>
+        <li>Used in web development</li>
+        <li>Cross platform</li>
+        <li>Large community support</li>
+        <li>Dynamic typing</li>
+        <li>Rich libraries</li>
+        </ul>`,
+
+        java: `<h3>java</h3>
+        <p>Java is a high-level, object-oriented language that runs on JVM.</p>
+        <ul>
+        <li>Platform independent</li>
+        <li>object-oriented</li>
+        <li>Automatic memeory management</li>
+        <li>Secure and robust</li>
+        </ul>`,
+
+        JavaScript: `<h3>JavaScript</h3>
+        <p>JavaScript is a client-side scripting language for web development.</p>
+        <ul>
+        <li>Runs in browser</li>  
+        <li>Dynamic Typing</li>
+        <li>Even-driven</li>
+        <li>Suports asynchronous programming</li>  
+        </ul>` ,
+
+        c: `<h3>C Programming</h3>
+        <ul>
+        <p>C is a procedural programming language mainly used for system-level programming.</p>
+        <li>Procedural language</li>
+        <li>Used in OS development</li>
+        <li>Fast and efficient</li>
+        <li>Supports pointers</li>
+        <li>Memory management</li>
+        <li>Foundation of many languages</li>
+        </ul>`,
+
+        cpp: `<h3>C++</h3>
+        <ul>
+        <p>C++ is an object-oriented programming language built on top of C.</p>
+        <li>Object Oriented</li>
+        <li>Used in game development</li>
+        <li>High performance</li>
+        <li>Supports polymorphism</li>
+        </ul>`,
+
+        html: `<h3>HTML</h3>
+        <ul>
+        <p>Data Structure is a concept used to organize data efficiently.</P>
+        <li>Structure of web pages</li>
+        <li>Uses tags</li>
+        <li>Works with CSS & JS</li>
+        <li>SEO friendly</li>
+        </ul>`,
+
+        DataStructure: `<h3>Data Structure</h3>
+        <p>Data Structure is a concept used to organize data efficiently.</p>
+        <ul>
+        <li>Arrays</li>
+        <li>Linked List</li>
+        <li>Stack</li>
+        <li>Queue</li>
+        <li>Tree</li>
+        <li>Graph</li>
+        </ul>`,
+
+        css: `<h3>css</h3>
+        <p>CSS is a styling language used to design web pages.</p>
+        <ul>
+        <li>Controls Colors,layout</li>
+         <li>Responsive Design</li>
+          <li>Animation</li>
+           <li>Flexbox & Grid</li>
+           </ul>`
+    };
+
+    document.getElementById("notesBox").style.display="block";
+    document.getElementById("notesBox").innerHTML=notes[skill];
+}
+
+const sections=document.querySelectorAll("section");
+
+window.addEventListener("scroll",()=>{
+    sections.forEach(sec=>{
+        const top=sec.getBoundingClientRect().top;
+        if(top<window.innerHeight-100){
+            sec.classList.add("show");
+        }
+    });
+});
+</script>
+
+</body>
+</html>
